@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Veterinário — Cuidado que vira confiança</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="#top" class="brand">
+      <svg class="paw" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+      <span id="brandName">Dr. Marcelo Andrade</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#depoimentos">Avaliações</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="header-cta">
+      <a href="#" class="btn btn-primary wa-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.86-1.24-4.72-4.13-4.86-4.32-.14-.19-1.17-1.55-1.17-2.96 0-1.4.73-2.09 1-2.38.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.53.72 1.79.85.26.14.43.2.5.31.06.12.06.68-.18 1.36z"/></svg>
+        WhatsApp
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <svg class="mobile-close" id="mobileClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#depoimentos">Avaliações</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#faq">Dúvidas</a>
+  <a href="#" class="btn btn-primary wa-link">Chamar no WhatsApp</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero-content">
+    <span class="hero-eyebrow">CRMV-SP 00000 · Clínica geral e felinos & caninos</span>
+    <h1>Seu pet merece um cuidado <em>que também acolhe você.</em></h1>
+    <p class="lead">Atendimento veterinário humanizado, diagnóstico cuidadoso e comunicação clara — do primeiro contato até o acompanhamento em casa.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn btn-primary wa-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.86-1.24-4.72-4.13-4.86-4.32-.14-.19-1.17-1.55-1.17-2.96 0-1.4.73-2.09 1-2.38.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.53.72 1.79.85.26.14.43.2.5.31.06.12.06.68-.18 1.36z"/></svg>
+        Agendar consulta
+      </a>
+      <a href="#sobre" class="btn btn-ghost">Conheça meu trabalho</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint"><span>role</span><span class="line"></span></div>
+</section>
+
+<div class="pulse-divider" data-pulse>
+  <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+    <path class="pulse-path" d="M0,45 L260,45 L300,45 L320,10 L345,80 L365,45 L420,45 Q460,45 480,45 L900,45 L925,20 L945,68 L965,45 L1200,45"
+      fill="none" stroke="#2F6E58" stroke-width="2.5"/>
+    <circle class="pulse-dot" cx="945" cy="68" r="6" fill="#C99B4D"/>
+  </svg>
+</div>
+
+<!-- ============ SOBRE ============ -->
+<section class="about section-pad" id="sobre">
+  <div class="container about-grid">
+    <div class="about-photo reveal">
+      <div class="photo-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg>
+        <strong>Foto profissional</strong>
+        <span>Espaço reservado — substitua por uma foto sua em ambiente de consulta ou com um paciente.</span>
+      </div>
+      <div class="about-badge">
+        <span class="num">12+</span>
+        <span class="lbl">anos dedicados à medicina veterinária</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">Quem cuida do seu melhor amigo</span>
+      <p class="name-line">Dr. Marcelo Andrade</p>
+      <p>Desde muito cedo, animais fizeram parte da minha vida — e escolher a veterinária foi a forma que encontrei de retribuir tudo o que eles me ensinaram sobre paciência e presença.</p>
+      <p>Ao longo de mais de uma década de atuação clínica, atendi centenas de cães e gatos, sempre com o mesmo princípio: explicar cada decisão com clareza para o tutor e tratar cada paciente como se fosse meu.</p>
+      <p>Acredito que medicina veterinária de verdade acontece na escuta — entender a rotina, os medos e as dúvidas de quem chega até mim é o primeiro passo de qualquer tratamento.</p>
+      <div class="about-traits">
+        <span class="trait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Atendimento humanizado</span>
+        <span class="trait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Comunicação clara</span>
+        <span class="trait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Atualização constante</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVIÇOS ============ -->
+<section class="services section-pad" id="servicos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">O que eu ofereço</span>
+      <h2>Cuidado completo, do check-up ao pós-operatório.</h2>
+      <p>Cada serviço foi pensado para reduzir o estresse do seu pet e a sua incerteza — com explicações claras em cada etapa.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-3-8-6.5-8-11a4 4 0 0 1 8-1.5A4 4 0 0 1 20 10c0 4.5-4 8-8 11z"/></svg></div>
+        <h3>Consultas</h3>
+        <p>Avaliação clínica completa, com escuta ativa das mudanças de comportamento e rotina do seu pet.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v6M9 5h6M7 12h10l-1 8H8l-1-8z"/></svg></div>
+        <h3>Vacinação</h3>
+        <p>Calendário vacinal individualizado, com lembretes para você nunca perder uma dose importante.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Atendimento clínico</h3>
+        <p>Acompanhamento de doenças crônicas e agudas com protocolo individualizado.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l4-4 4 4 4-8 4 8"/></svg></div>
+        <h3>Cirurgias</h3>
+        <p>Procedimentos com protocolo anestésico seguro e acompanhamento pós-operatório próximo.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12h8M12 8v8"/></svg></div>
+        <h3>Exames</h3>
+        <p>Exames laboratoriais e de imagem com laudos explicados em linguagem acessível.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 6.8L22 9.3l-5.6 4.5L18 22l-6-4-6 4 1.6-8.2L2 9.3l7.6-.5z"/></svg></div>
+        <h3>Orientações preventivas</h3>
+        <p>Nutrição, comportamento e cuidados diários para evitar problemas antes que apareçam.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card wide reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v9h14v-9"/></svg></div>
+        <h3>Atendimento domiciliar</h3>
+        <p>Para pets idosos, ansiosos ou com mobilidade reduzida, levo a consulta até o conforto da sua casa.</p>
+        <a href="#faq" class="more">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFERENCIAIS ============ -->
+<section class="diff section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Por que tutores confiam</span>
+      <h2>O que muda quando o cuidado vem em primeiro lugar.</h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Atendimento humanizado</h4>
+        <p>Cada consulta respeita o tempo e o medo do animal — sem pressa, sem estresse desnecessário.</p>
+      </div>
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Diagnóstico cuidadoso</h4>
+        <p>Investigo a fundo antes de indicar exames ou tratamentos — sem procedimentos desnecessários.</p>
+      </div>
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Comunicação clara</h4>
+        <p>Explico diagnóstico, opções e custos antes de qualquer decisão — sem termos técnicos incompreensíveis.</p>
+      </div>
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Bem-estar em 1º lugar</h4>
+        <p>Toda decisão clínica passa pelo filtro: isso melhora a qualidade de vida do animal?</p>
+      </div>
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Atualização constante</h4>
+        <p>Participo de cursos e congressos para trazer protocolos atuais para a rotina de atendimento.</p>
+      </div>
+      <div class="diff-item reveal">
+        <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+        <h4>Responsabilidade profissional</h4>
+        <p>Registro completo do histórico clínico do seu pet, acessível sempre que você precisar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROVA SOCIAL ============ -->
+<section class="social section-pad" id="depoimentos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Quem já confiou</span>
+      <h2>Tutores que encontraram tranquilidade aqui.</h2>
+    </div>
+    <div class="stats-row">
+      <div class="stat reveal"><div class="n">12+</div><div class="l">anos de experiência clínica</div></div>
+      <div class="stat reveal"><div class="n">3.500+</div><div class="l">atendimentos realizados</div></div>
+      <div class="stat reveal"><div class="n">4.9/5</div><div class="l">avaliação média dos tutores</div></div>
+      <div class="stat reveal"><div class="n">98%</div><div class="l">retornariam para nova consulta</div></div>
+    </div>
+    <div class="testi-track reveal">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Explicou cada etapa do tratamento do meu gato com muita paciência. Nunca me senti apressada."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">A</div>
+          <div><div class="name">Ana Paula</div><div class="pet">tutora da Mel, gata</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Meu cachorro idoso ficou muito mais tranquilo com o atendimento domiciliar."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">R</div>
+          <div><div class="name">Rodrigo M.</div><div class="pet">tutor do Thor, cão</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Diagnóstico rápido e correto numa emergência. Serei grata para sempre."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">C</div>
+          <div><div class="name">Camila S.</div><div class="pet">tutora da Nina, gata</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="testi-note">Depoimentos de exemplo — substitua pelos relatos reais dos seus clientes.</p>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="gallery section-pad" id="galeria">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Bastidores</span>
+      <h2>Momentos de cuidado, um a um.</h2>
+      <p>Espaços reservados abaixo — substitua pelas fotos reais do consultório, das consultas e dos pacientes atendidos.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item h2 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Consulta em andamento</span></div>
+      <div class="gallery-item h1 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Paciente atendido</span></div>
+      <div class="gallery-item h3 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Bastidores da clínica</span></div>
+      <div class="gallery-item h1 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Carinho com paciente</span></div>
+      <div class="gallery-item h2 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Sala de exames</span></div>
+      <div class="gallery-item h3 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-4-4 3-3-2-6 5"/></svg><span>Animal atendido</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESSO ============ -->
+<section class="process section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Da mensagem no WhatsApp ao acompanhamento em casa.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-n">01</span>
+        <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2z"/></svg>
+        <h4>Agendamento</h4>
+        <p>Você chama no WhatsApp e combinamos o melhor horário para vocês dois.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">02</span>
+        <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4-3-8-6.5-8-11a4 4 0 0 1 8-1.5A4 4 0 0 1 20 10c0 4.5-4 8-8 11z"/></svg>
+        <h4>Consulta</h4>
+        <p>Exame físico completo e conversa aberta sobre rotina, histórico e sintomas.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">03</span>
+        <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <h4>Diagnóstico</h4>
+        <p>Explico o que encontrei e quais são as opções — com tempo para suas perguntas.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">04</span>
+        <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v6M9 5h6M7 12h10l-1 8H8l-1-8z"/></svg>
+        <h4>Tratamento</h4>
+        <p>Plano terapêutico claro, com prazos e instruções fáceis de seguir em casa.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">05</span>
+        <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12l4-4 4 4 4-8 4 8"/></svg>
+        <h4>Acompanhamento</h4>
+        <p>Retorno de checagem e canal aberto no WhatsApp para qualquer dúvida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq section-pad" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Tudo o que tutores costumam perguntar.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q">Como faço para agendar uma consulta?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Basta chamar pelo WhatsApp com o nome do seu pet, a espécie e o motivo da consulta. Combinamos o melhor horário juntos.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Quais animais o consultório atende?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Atendo cães e gatos de todas as idades, do filhote ao pet idoso, incluindo casos preventivos e clínicos.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Vocês atendem emergências?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Sim, dentro da disponibilidade de agenda. Em caso de urgência, chame direto no WhatsApp para orientação imediata.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Como funciona a consulta na prática?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Começamos com uma conversa sobre a rotina do pet, seguida de exame físico completo e explicação detalhada dos próximos passos.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Quais formas de pagamento são aceitas?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Aceito cartão de crédito, débito, Pix e dinheiro. Parcelamento disponível para procedimentos de maior valor.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta-final">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--amber);">Vamos cuidar juntos</span>
+    <h2>Seu melhor amigo merece um atendimento de confiança.</h2>
+    <p>Chame agora no WhatsApp e vamos encontrar o melhor horário para cuidar de quem você mais ama.</p>
+    <a href="#" class="btn btn-primary wa-link">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.86-1.24-4.72-4.13-4.86-4.32-.14-.19-1.17-1.55-1.17-2.96 0-1.4.73-2.09 1-2.38.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.53.72 1.79.85.26.14.43.2.5.31.06.12.06.68-.18 1.36z"/></svg>
+      Falar no WhatsApp agora
+    </a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 8.5c1.1 0 2-1.12 2-2.5S9.6 3.5 8.5 3.5 6.5 4.62 6.5 6s.9 2.5 2 2.5zm7 0c1.1 0 2-1.12 2-2.5S16.6 3.5 15.5 3.5 13.5 4.62 13.5 6s.9 2.5 2 2.5zM4 12.5C4 11.12 4.9 10 6 10s2 1.12 2 2.5S7.1 15 6 15s-2-1.12-2-2.5zm14 0c0-1.38.9-2.5 2-2.5s2 1.12 2 2.5S21.1 15 20 15s-2-1.12-2-2.5zM12 11c-2.8 0-6 2.2-6 5.2 0 1.7 1.3 2.8 2.9 2.8.9 0 1.6-.3 2.3-.6.6-.3 1.1-.5 1.8-.5s1.2.2 1.8.5c.7.3 1.4.6 2.3.6 1.6 0 2.9-1.1 2.9-2.8 0-3-3.2-5.2-6-5.2z"/></svg>
+          Dr. Marcelo Andrade
+        </div>
+        <p>Medicina veterinária com cuidado, clareza e respeito por cada história de cada família.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2c0-.55.45-1 1-1z"/></svg></a>
+          <a href="#" class="wa-link" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li id="footerWa">WhatsApp: (00) 00000-0000</li>
+          <li>Rua das Acácias, 120 — Centro</li>
+          <li>CRMV-SP 00000</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Horário</h5>
+        <ul>
+          <li>Seg a sex — 8h às 19h</li>
+          <li>Sábado — 8h às 13h</li>
+          <li>Domingo — fechado</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Dr. Marcelo Andrade — Todos os direitos reservados.</span>
+      <span>Site criado com cuidado, do mesmo jeito que os atendimentos.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float wa-link" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.86-1.24-4.72-4.13-4.86-4.32-.14-.19-1.17-1.55-1.17-2.96 0-1.4.73-2.09 1-2.38.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.53.72 1.79.85.26.14.43.2.5.31.06.12.06.68-.18 1.36z"/></svg>
+</a>
+
+<script src="index.js"></script>
+</body>
+</html>
