@@ -1,24 +1,20 @@
-/* ============================================
-   CONFIGURAÇÃO RÁPIDA — troque aqui, o resto do
-   site já se ajusta sozinho.
-   ============================================ */
 :root {
   /* Paleta */
   --pine: #16302b; /* verde-mata profundo */
   --pine-2: #1d3d36;
   --vet: #2f6e58; /* verde-veterinário */
   --vet-dark: #24594a;
-  --sage: #eaf2ed; /* verde-sálvia claro */
+  --background-cont02: #eaf2ed; /* verde-sálvia claro */
   --sage-2: #dceae2;
-  --ivory: #fbf9f4; /* marfim base */
+  --background-cont01: #001216; /* marfim base */
   --blue: #6e93a3; /* azul-suave */
   --amber: #c99b4d; /* pulso — usar com extrema moderação */
   --ink: #16241f;
   --ink-soft: #4b5f58;
   --white: #ffffff;
 
-  --serif: "Fraunces", serif;
-  --sans: "Manrope", sans-serif;
+  --serif: "Poppins";
+  --sans: "Poppins";
 
   --radius-lg: 28px;
   --radius-md: 18px;
@@ -38,7 +34,7 @@ html {
 body {
   font-family: var(--sans);
   color: var(--ink);
-  background: var(--ivory);
+  background: var(--background-cont01);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -268,7 +264,7 @@ button:focus-visible {
     color: #fff;
   }
   .site-header.scrolled .nav-toggle {
-    background: var(--sage);
+    background: var(--background-cont02);
     color: var(--pine);
   }
 }
@@ -436,7 +432,7 @@ button:focus-visible {
 
 /* ============ SOBRE ============ */
 .about {
-  background: var(--ivory);
+  background: var(--background-cont01);
 }
 .about-grid {
   display: grid;
@@ -451,7 +447,7 @@ button:focus-visible {
   aspect-ratio: 4/5;
   border-radius: var(--radius-lg);
   border: 1.5px dashed rgba(22, 48, 43, 0.35);
-  background: var(--sage);
+  background: var(--background-cont02);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -521,7 +517,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   gap: 8px;
-  background: var(--sage);
+  background: var(--background-cont02);
   color: var(--vet-dark);
   padding: 9px 16px;
   border-radius: 100px;
@@ -546,7 +542,7 @@ button:focus-visible {
 
 /* ============ SERVIÇOS ============ */
 .services {
-  background: var(--sage);
+  background: var(--background-cont02);
 }
 .services-grid {
   display: grid;
@@ -572,7 +568,7 @@ button:focus-visible {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: var(--sage);
+  background: var(--background-cont02);
   color: var(--vet);
   display: flex;
   align-items: center;
@@ -679,7 +675,7 @@ button:focus-visible {
 
 /* ============ PROVA SOCIAL ============ */
 .social {
-  background: var(--ivory);
+  background: var(--background-cont01);
 }
 .stats-row {
   display: grid;
@@ -758,7 +754,7 @@ button:focus-visible {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--sage);
+  background: var(--background-cont02);
   color: var(--vet);
   display: flex;
   align-items: center;
@@ -785,7 +781,7 @@ button:focus-visible {
 
 /* ============ GALERIA ============ */
 .gallery {
-  background: var(--sage);
+  background: var(--background-cont02);
 }
 .gallery-grid {
   columns: 4 220px;
@@ -837,7 +833,7 @@ button:focus-visible {
 
 /* ============ PROCESSO ============ */
 .process {
-  background: var(--ivory);
+  background: var(--background-cont01);
 }
 .steps {
   display: grid;
@@ -889,7 +885,7 @@ button:focus-visible {
 
 /* ============ FAQ ============ */
 .faq {
-  background: var(--sage);
+  background: var(--background-cont02);
 }
 .faq-list {
   max-width: 760px;
@@ -965,7 +961,7 @@ button:focus-visible {
   box-shadow: 0 20px 45px -18px rgba(0, 0, 0, 0.5);
 }
 .cta-final .btn-primary:hover {
-  background: var(--sage);
+  background: var(--background-cont02);
 }
 .cta-final .btn-primary svg {
   color: var(--vet);
@@ -1127,3 +1123,5 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+
+/*isso acaba se tornando cansativo com o tempo, ao menos agora sei como usar svg*/
